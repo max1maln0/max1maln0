@@ -1,5 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="15" fill="#100c10"/>
-<rect x=".5" y=".5" width="63" height="63" rx="14.5" stroke="#522326" fill="none"/>
-<g fill="none" stroke="#ff5241" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="29" cy="20" rx="16" ry="7"/><path d="M13 20V43A16 7 0 0 0 29 50M13 31A16 7 0 0 0 29 38M45 20V27"/><path d="M52 39A10 10 0 1 1 46 33M52 32v8h-8" stroke="#ffe0d8"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="256" viewBox="0 0 272 256">
+<title>Night Shift — BACKUP</title>
+<desc>Restore an encrypted backup. Verify all 10,000 test orders.</desc>
+<style>
+@keyframes signal{0%,100%{transform:scaleY(.35)}45%{transform:scaleY(1)}75%{transform:scaleY(.65)}}
+@keyframes check{0%,8%{stroke-dashoffset:24}26%,86%{stroke-dashoffset:0}100%{stroke-dashoffset:-24}}
+@keyframes beam{to{stroke-dashoffset:-68}}
+@media(prefers-reduced-motion:no-preference){
+ .bar{animation:signal 1.65s ease-in-out infinite}
+ .tick{stroke-dasharray:24;animation:check 4s ease-in-out infinite}
+ .packet{animation:beam 2s linear infinite}
+}
+</style>
+<defs>
+<clipPath id="crop"><rect x="3" y="2" width="266" height="250" rx="17"/></clipPath>
+<radialGradient id="halo">
+ <stop stop-color="#b52418"/><stop offset=".46" stop-color="#59141a"/><stop offset="1" stop-color="#0b090d"/>
+</radialGradient>
+<linearGradient id="red" x1="0" x2=".3" y2="1">
+ <stop stop-color="#ffab82"/><stop offset=".45" stop-color="#ff523c"/><stop offset="1" stop-color="#bf170f"/>
+</linearGradient>
+<linearGradient id="dark" x2="0" y2="1"><stop stop-color="#491218"/><stop offset="1" stop-color="#110b0f"/></linearGradient>
+<linearGradient id="metal" x2="1" y2="0"><stop stop-color="#fb4636"/><stop offset=".12" stop-color="#ae251b"/><stop offset=".5" stop-color="#50161a"/><stop offset="1" stop-color="#140d12"/></linearGradient>
+</defs>
+<g clip-path="url(#crop)" font-family="Arial, Helvetica, sans-serif">
+<rect width="272" height="256" fill="#0b090d"/>
+<ellipse cx="136" cy="68" rx="150" ry="80" fill="url(#halo)"/><circle cx="111" cy="15" r=".7" fill="#ffb69e" opacity=".7"/><circle cx="23" cy="34" r=".4" fill="#ffb69e" opacity=".2"/><circle cx="33" cy="117" r=".8" fill="#ffb69e" opacity=".3"/><circle cx="193" cy="44" r=".3" fill="#ffb69e" opacity=".4"/><circle cx="243" cy="104" r=".5" fill="#ffb69e" opacity=".4"/><circle cx="205" cy="47" r=".5" fill="#ffb69e" opacity=".3"/><circle cx="110" cy="59" r=".5" fill="#ffb69e" opacity=".3"/><circle cx="161" cy="107" r=".7" fill="#ffb69e" opacity=".5"/><circle cx="123" cy="87" r=".6" fill="#ffb69e" opacity=".5"/><circle cx="255" cy="24" r=".6" fill="#ffb69e" opacity=".6"/><circle cx="189" cy="70" r=".7" fill="#ffb69e" opacity=".4"/><circle cx="235" cy="65" r=".3" fill="#ffb69e" opacity=".5"/><circle cx="14" cy="39" r=".4" fill="#ffb69e" opacity=".6"/><circle cx="93" cy="92" r=".8" fill="#ffb69e" opacity=".7"/><circle cx="13" cy="50" r=".7" fill="#ffb69e" opacity=".5"/><circle cx="82" cy="123" r=".3" fill="#ffb69e" opacity=".2"/><circle cx="207" cy="20" r=".3" fill="#ffb69e" opacity=".5"/><circle cx="156" cy="65" r=".7" fill="#ffb69e" opacity=".3"/><circle cx="96" cy="83" r=".7" fill="#ffb69e" opacity=".4"/><circle cx="45" cy="44" r=".5" fill="#ffb69e" opacity=".4"/><circle cx="89" cy="119" r=".8" fill="#ffb69e" opacity=".4"/><circle cx="203" cy="74" r=".5" fill="#ffb69e" opacity=".5"/><circle cx="42" cy="110" r=".5" fill="#ffb69e" opacity=".5"/><circle cx="77" cy="28" r=".8" fill="#ffb69e" opacity=".5"/><circle cx="204" cy="62" r=".3" fill="#ffb69e" opacity=".4"/><circle cx="52" cy="50" r=".3" fill="#ffb69e" opacity=".2"/><circle cx="235" cy="21" r=".5" fill="#ffb69e" opacity=".3"/><circle cx="260" cy="86" r=".6" fill="#ffb69e" opacity=".5"/><circle cx="27" cy="78" r=".3" fill="#ffb69e" opacity=".5"/><circle cx="46" cy="86" r=".6" fill="#ffb69e" opacity=".3"/><circle cx="234" cy="102" r=".8" fill="#ffb69e" opacity=".4"/><circle cx="48" cy="92" r=".3" fill="#ffb69e" opacity=".2"/><circle cx="175" cy="110" r=".8" fill="#ffb69e" opacity=".5"/><circle cx="227" cy="58" r=".3" fill="#ffb69e" opacity=".6"/><circle cx="159" cy="90" r=".6" fill="#ffb69e" opacity=".4"/><circle cx="20" cy="116" r=".6" fill="#ffb69e" opacity=".5"/><circle cx="12" cy="99" r=".5" fill="#ffb69e" opacity=".6"/><circle cx="203" cy="80" r=".3" fill="#ffb69e" opacity=".3"/><circle cx="133" cy="45" r=".6" fill="#ffb69e" opacity=".6"/><circle cx="174" cy="55" r=".4" fill="#ffb69e" opacity=".7"/><circle cx="166" cy="76" r=".5" fill="#ffb69e" opacity=".2"/><circle cx="186" cy="103" r=".4" fill="#ffb69e" opacity=".4"/><circle cx="35" cy="123" r=".4" fill="#ffb69e" opacity=".7"/><circle cx="263" cy="107" r=".3" fill="#ffb69e" opacity=".7"/><circle cx="209" cy="56" r=".4" fill="#ffb69e" opacity=".4"/><circle cx="55" cy="54" r=".5" fill="#ffb69e" opacity=".5"/><circle cx="252" cy="87" r=".3" fill="#ffb69e" opacity=".5"/><circle cx="7" cy="26" r=".4" fill="#ffb69e" opacity=".7"/><circle cx="241" cy="121" r=".4" fill="#ffb69e" opacity=".7"/><circle cx="105" cy="88" r=".7" fill="#ffb69e" opacity=".6"/><circle cx="169" cy="61" r=".6" fill="#ffb69e" opacity=".3"/><circle cx="64" cy="81" r=".8" fill="#ffb69e" opacity=".5"/><circle cx="85" cy="120" r=".8" fill="#ffb69e" opacity=".7"/><circle cx="178" cy="72" r=".7" fill="#ffb69e" opacity=".6"/><ellipse cx="136" cy="73" rx="110" ry="28" transform="rotate(6 136 73)" stroke="#ff7852" stroke-opacity="0.31" fill="none"/><ellipse cx="136" cy="73" rx="120" ry="34" transform="rotate(6 136 73)" stroke="#ff7852" stroke-opacity="0.24" fill="none"/><ellipse cx="136" cy="73" rx="130" ry="40" transform="rotate(6 136 73)" stroke="#ff7852" stroke-opacity="0.18" fill="none"/><ellipse cx="136" cy="73" rx="140" ry="46" transform="rotate(6 136 73)" stroke="#ff7852" stroke-opacity="0.11" fill="none"/><text x="20" y="25" font-family="Consolas, monospace" font-size="11.5" letter-spacing="1.5" fill="#ff826b">03 / BACKUP</text>
+ <path d="M239 26l11-11m-10 0h10v10" fill="none" stroke="#ffd4c2" stroke-width="1.8"/>
+ <path d="M40 67h7m-3.5 -3.5v7M213 90h6m-3 -3v6" stroke="#ffc2a3" opacity=".8"/><g transform="translate(86 85)">
+    <path d="M-23 0v14a23 8 0 0 0 46 0V0" fill="url(#metal)" stroke="#ff7357"/>
+    <ellipse rx="23" ry="8" fill="url(#dark)" stroke="#ff9674" stroke-width="1.5"/>
+    <circle cx="13" cy="10" r="1.6" fill="#ffdec0"/></g><g transform="translate(86 70)">
+    <path d="M-23 0v14a23 8 0 0 0 46 0V0" fill="url(#metal)" stroke="#ff7357"/>
+    <ellipse rx="23" ry="8" fill="url(#dark)" stroke="#ff9674" stroke-width="1.5"/>
+    <circle cx="13" cy="10" r="1.6" fill="#ffdec0"/></g><g transform="translate(86 55)">
+    <path d="M-23 0v14a23 8 0 0 0 46 0V0" fill="url(#metal)" stroke="#ff7357"/>
+    <ellipse rx="23" ry="8" fill="url(#dark)" stroke="#ff9674" stroke-width="1.5"/>
+    <circle cx="13" cy="10" r="1.6" fill="#ffdec0"/></g><g transform="translate(186 85)">
+    <path d="M-23 0v14a23 8 0 0 0 46 0V0" fill="url(#metal)" stroke="#ff7357"/>
+    <ellipse rx="23" ry="8" fill="url(#dark)" stroke="#ff9674" stroke-width="1.5"/>
+    <circle cx="13" cy="10" r="1.6" fill="#ffdec0"/></g><g transform="translate(186 70)">
+    <path d="M-23 0v14a23 8 0 0 0 46 0V0" fill="url(#metal)" stroke="#ff7357"/>
+    <ellipse rx="23" ry="8" fill="url(#dark)" stroke="#ff9674" stroke-width="1.5"/>
+    <circle cx="13" cy="10" r="1.6" fill="#ffdec0"/></g><g transform="translate(186 55)">
+    <path d="M-23 0v14a23 8 0 0 0 46 0V0" fill="url(#metal)" stroke="#ff7357"/>
+    <ellipse rx="23" ry="8" fill="url(#dark)" stroke="#ff9674" stroke-width="1.5"/>
+    <circle cx="13" cy="10" r="1.6" fill="#ffdec0"/></g><path d="M110 75h52" stroke="#f34733" stroke-width="2" stroke-dasharray="3 3"/>
+ <path d="M110 75h52" stroke="#fff4d8" stroke-width="3" stroke-dasharray="9 59" stroke-linecap="round" class="packet"/>
+ <path d="M151 68l9 7-9 7" fill="none" stroke="#ffb999" stroke-width="2.4"/>
+ <circle cx="205" cy="94" r="13" fill="#f43521" stroke="#ffb393"/>
+ <path d="M199 94l4 4 8-9" stroke="#fff4dd" fill="none" stroke-width="2.6" stroke-linecap="round"/><path d="M20 124h232" stroke="#4d2223"/>
+ <text x="20" y="153" fill="#fff5ed" font-weight="700" font-size="20" letter-spacing="-.45">Night Shift</text>
+ <g fill="#e1d4d2" font-size="14.2"><text x="20" y="177">Restore an encrypted backup.</text><text x="20" y="196">Verify all 10,000 test orders.</text></g>
+ <text x="20" y="230" fill="#ff8974" font-family="Consolas,monospace" font-weight="bold" font-size="12">Bash · MySQL · Docker</text></g>
+ <rect x="3" y="2" width="266" height="250" rx="17" stroke="#642c2c" fill="none"/>
 </svg>

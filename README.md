@@ -8,41 +8,38 @@
 
 ### <img src="./assets/h-about.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;About me
 
-I’m **Maxim**. I work on both **systems analysis** and **full-stack development**. My favorite part is taking an idea from the first flowchart to a working app.
+I’m **Maxim**. On a project like MIREA Career Bot, I like starting with a question. *What if two students pick the same time?* The answer shapes both the booking screen and the API behind it.
 
-On a project like MIREA Career Bot, that starts with a question. *What if two students pick the same time?* From there, I map out what each person sees and how the API handles the booking.
+<img src="./assets/i-point.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;I work on both **full-stack development** and **systems analysis**.<br>
+<img src="./assets/i-point.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;I like taking an idea from the first flowchart to a working app.<br>
+<img src="./assets/i-point.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;My main tools are **Next.js**, **Python** and **Go**.<br>
+<img src="./assets/i-point.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;I’m especially interested in how product decisions shape software architecture.
 
 ### <img src="./assets/h-stack.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;Tech stack
 
 <p align="center">
-  <img src="./assets/stack-1.svg" width="384" alt="Next.js, React, JavaScript, TypeScript"><img src="./assets/stack-2.svg" width="384" alt="Tailwind, Python, Go, FastAPI"><br>
-  <img src="./assets/stack-3.svg" width="384" alt="PostgreSQL, MySQL, SQLite, Docker"><img src="./assets/stack-4.svg" width="384" alt="Bash, Git, GitHub, Telegram">
+  <picture>
+    <source media="(max-width: 860px)" srcset="./assets/stack-mobile.svg">
+    <img src="./assets/stack.svg" alt="Next.js, React, JavaScript, TypeScript, Tailwind CSS, Python, Go, FastAPI, PostgreSQL, MySQL, SQLite, Docker, Bash, Git, GitHub and Telegram" width="840">
+  </picture>
 </p>
 
 ### <img src="./assets/h-build.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;What I build
 
-- **Web apps and Telegram Mini Apps** with Next.js, React and TypeScript.
-- **Bots and APIs** with Python, FastAPI and Go, backed by PostgreSQL, MySQL or SQLite.
-- **System designs** that connect user flows, access rules and data models to API contracts.
+<img src="./assets/i-flow.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Systems analysis** — I turn requirements into user flows, process diagrams and API documentation.<br>
+<img src="./assets/i-web.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Web apps** — I build responsive interfaces with React, Next.js and Tailwind CSS.<br>
+<img src="./assets/i-mini.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Telegram Mini Apps** — I connect web interfaces to Telegram through the WebApp API.<br>
+<img src="./assets/i-bot.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Telegram bots** — I use Python for chat commands, reminders and booking confirmations.<br>
+<img src="./assets/i-api.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Backend services** — I write APIs in Go or use FastAPI with Python.<br>
+<img src="./assets/i-lock.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Access control** — I use JWTs for authentication and roles to decide who can do what.<br>
+<img src="./assets/i-db.svg" width="17" height="17" align="absmiddle" alt=""> &nbsp;**Databases** — I design schemas and write queries for PostgreSQL, MySQL and SQLite.
 
 ### <img src="./assets/h-projects.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;Selected projects
 
-<p>
-  <img align="left" src="./assets/career.svg" width="46" alt="">
-  <strong><a href="https://github.com/max1maln0/mirea_career_bot">MIREA Career Bot</a></strong> &nbsp; <code>Next.js</code> <code>Python</code> <code>PostgreSQL</code><br>
-  Students propose times in a Telegram Mini App. A career advisor confirms the appointment.
-</p>
-
-<p>
-  <img align="left" src="./assets/ghost.svg" width="46" alt="">
-  <strong><a href="https://github.com/max1maln0/GhostAssist">GhostAssist</a></strong> &nbsp; <code>Python</code> <code>Windows</code><br>
-  A Windows assistant that takes voice or screenshot input and shows answers in a small overlay.
-</p>
-
-<p>
-  <img align="left" src="./assets/night.svg" width="46" alt="">
-  <strong><a href="https://github.com/max1maln0/nightshift-mysql-backup">Night Shift</a></strong> &nbsp; <code>Bash</code> <code>MySQL</code> <code>Docker</code><br>
-  A backup tool that restores 10,000 test orders on a second MySQL server and checks every row.
+<p align="center">
+  <a href="https://github.com/max1maln0/mirea_career_bot"><img src="./assets/career.svg" width="272" alt="MIREA Career Bot — Students suggest time slots. A career advisor confirms one. Next.js · Python · PostgreSQL"></a>
+  <a href="https://github.com/max1maln0/GhostAssist"><img src="./assets/ghost.svg" width="272" alt="GhostAssist — Ask by voice or screenshot. Read the reply in an overlay. Python · Tk · WASAPI"></a>
+  <a href="https://github.com/max1maln0/nightshift-mysql-backup"><img src="./assets/night.svg" width="272" alt="Night Shift — Restore an encrypted backup. Verify all 10,000 test orders. Bash · MySQL · Docker"></a>
 </p>
 
 ### <img src="./assets/h-activity.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;GitHub activity
@@ -59,4 +56,8 @@ On a project like MIREA Career Bot, that starts with a question. *What if two st
 
 ### <img src="./assets/h-contact.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp;Contacts
 
-**[Telegram · @max1maln0](https://t.me/max1maln0)** &nbsp; / &nbsp; [GitHub](https://github.com/max1maln0) &nbsp; / &nbsp; [All repositories ↗](https://github.com/max1maln0?tab=repositories)
+<a href="https://t.me/max1maln0"><img src="./assets/contact.svg" width="100%" alt="Message @max1maln0 on Telegram"></a>
+
+<p align="center">
+  <a href="https://github.com/max1maln0">GitHub · @max1maln0</a> &nbsp; / &nbsp; <a href="https://github.com/max1maln0?tab=repositories">All repositories ↗</a>
+</p>
